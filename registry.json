@@ -1,3 +1,4 @@
+
 {
     "packages": {
         "colors": {
@@ -14,6 +15,11 @@
             "repository": "kaiossyt/vyron-math",
             "version": "1.0.0",
             "description": "Mathematical utilities for VYRON"
+        },
+        "vygui": {
+            "repository": "kaiossyt/vygui",
+            "version": "0.1.0",
+            "description": "Desktop GUI framework for creating applications entirely with VYRON"
         }
     }
 }

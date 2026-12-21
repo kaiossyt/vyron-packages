@@ -2,13 +2,18 @@
     "packages": {
         "colors": {
             "repository": "kaiossyt/vyron-colors",
-            "version": "1.0.1",
+            "version": "1.0.0",
             "description": "Color utilities for VYRON"
         },
         "random": {
             "repository": "kaiossyt/vyron-random",
             "version": "1.0.0",
             "description": "Random number and selection utilities for VYRON"
+        },
+        "math": {
+            "repository": "kaiossyt/vyron-math",
+            "version": "1.0.0",
+            "description": "Mathematical utilities for VYRON"
         }
     }
 }
